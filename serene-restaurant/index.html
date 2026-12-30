@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SÉRÉNÉ — a contemporary dining experience shaped by seasonal ingredients, thoughtful craft and warm hospitality." />
+  <title>SÉRÉNÉ — A Contemporary Dining Experience</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announcement">AN EVENING TO REMEMBER · NOW TAKING RESERVATIONS</div>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Serene home">SÉRÉNÉ<span>RESTAURANT · LONDON</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#story">Our story</a><a href="#menu">The menu</a><a href="#gallery">Gallery</a><a href="#contact">Visit us</a>
+      <a class="nav-cta" href="#reservation">Book a table <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-image" role="img" aria-label="Elegant fine dining table with candlelight"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow light">A NEW PERSPECTIVE ON DINING</p>
+        <h1>Made for<br><em>the moment.</em></h1>
+        <p class="hero-copy">Seasonal flavours, thoughtful craft and the kind of hospitality that makes an evening linger.</p>
+        <div class="hero-actions"><a class="button button-gold" href="#reservation">Reserve your table <span>↗</span></a><a class="text-link light-link" href="#menu">Explore the menu <span>↓</span></a></div>
+      </div>
+      <div class="hero-note"><span>01 / 04</span><span>MARYLEBONE, LONDON</span></div>
+    </section>
+
+    <section class="intro section-wrap" id="story">
+      <div class="intro-kicker"><span class="small-line"></span><span>THE SÉRÉNÉ PHILOSOPHY</span></div>
+      <div class="intro-main"><h2>Good food.<br><em>Good company.</em><br>Nothing else.</h2><div class="intro-text"><p class="lead">We believe the best meals are never just about what's on the plate.</p><p>They are about the people around the table, the stories shared between courses and the little details that turn an ordinary evening into something special.</p><a class="text-link dark-link" href="#contact">A little more about us <span>↗</span></a></div></div>
+      <div class="intro-photo"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1600&q=85" alt="Beautifully presented fine dining dishes on a restaurant table" loading="lazy"><span class="photo-caption">A PLACE TO SLOW DOWN · EST. 2024</span></div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-wrap menu-wrap">
+        <div class="section-heading"><div><p class="eyebrow">A TASTE OF SÉRÉNÉ</p><h2>Thoughtfully<br><em>seasonal.</em></h2></div><p class="heading-side">A changing selection inspired by the best ingredients of the season. Made with care, served with joy.</p></div>
+        <div class="menu-tabs" role="tablist" aria-label="Menu categories"><button class="tab active" data-category="starters" role="tab" aria-selected="true">To begin</button><button class="tab" data-category="mains" role="tab" aria-selected="false">The mains</button><button class="tab" data-category="desserts" role="tab" aria-selected="false">Something sweet</button></div>
+        <div class="menu-grid" id="menu-items" aria-live="polite"></div>
+        <div class="menu-footer"><span>Our menu changes with the seasons.</span><a class="text-link dark-link" href="#reservation">Join us for dinner <span>↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="quote-section"><div class="quote-mark">“</div><blockquote>There is always room<br>for one more at the table.</blockquote><p>THE SÉRÉNÉ WAY</p></section>
+
+    <section class="gallery-section section-wrap" id="gallery">
+      <div class="section-heading gallery-heading"><div><p class="eyebrow">A CLOSER LOOK</p><h2>Little moments,<br><em>beautifully made.</em></h2></div><p class="heading-side">From the first pour to the last bite, every detail has a place.</p></div>
+      <div class="gallery-grid">
+        <button class="gallery-item gallery-tall" data-full="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1800&q=90" aria-label="View restaurant interior"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80" alt="Warm, intimate restaurant interior" loading="lazy"><span>THE SPACE</span></button>
+        <button class="gallery-item" data-full="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1800&q=90" aria-label="View signature dish"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80" alt="A beautifully plated seasonal dish" loading="lazy"><span>ON THE TABLE</span></button>
+        <button class="gallery-item" data-full="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?auto=format&fit=crop&w=1800&q=90" aria-label="View fresh ingredients"><img src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?auto=format&fit=crop&w=900&q=80" alt="Fresh ingredients prepared in the kitchen" loading="lazy"><span>IN SEASON</span></button>
+        <button class="gallery-item gallery-wide" data-full="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1800&q=90" aria-label="View dining experience"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=80" alt="An elegant restaurant dining experience" loading="lazy"><span>THE EXPERIENCE</span></button>
+      </div>
+    </section>
+
+    <section class="reservation-section" id="reservation">
+      <div class="reservation-image"></div><div class="reservation-panel"><p class="eyebrow">YOUR TABLE IS WAITING</p><h2>Make an<br><em>evening of it.</em></h2><p class="reservation-copy">Whether it's a long lunch, a special occasion or simply Tuesday, we'd love to welcome you.</p>
+        <form id="booking-form" class="booking-form">
+          <label>Your name<input name="name" type="text" placeholder="Full name" required></label>
+          <div class="form-row"><label>Date<input name="date" type="date" required></label><label>Time<select name="time" required><option value="">Select time</option><option>12:00</option><option>13:00</option><option>18:00</option><option>18:30</option><option>19:00</option><option>19:30</option><option>20:00</option><option>20:30</option></select></label></div>
+          <div class="form-row"><label>Guests<select name="guests"><option>2 guests</option><option>1 guest</option><option>3 guests</option><option>4 guests</option><option>5 guests</option><option>6 guests</option></select></label><label>Email<input name="email" type="email" placeholder="you@example.com" required></label></div>
+          <button class="button button-dark" type="submit">Request a reservation <span>↗</span></button>
+          <p class="form-note">Demo booking form · Your request will open in your email app.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="contact-section section-wrap" id="contact"><div class="contact-left"><p class="eyebrow">COME FIND US</p><h2>We'll save<br><em>you a seat.</em></h2><p>Good food is better shared. Come as you are, stay a little longer.</p><a class="button button-outline" href="https://maps.google.com/?q=Marylebone+London" target="_blank" rel="noopener">Find your way here ↗</a></div><div class="contact-details"><div><span class="detail-label">THE ADDRESS</span><p>18 Welbeck Street<br>Marylebone, London W1G 8ER</p></div><div><span class="detail-label">OPENING HOURS</span><p>Tuesday – Sunday<br>12:00 – 22:00<br>Monday · Closed</p></div><div><span class="detail-label">SAY HELLO</span><p><a href="tel:+442079460218">+44 20 7946 0218</a><br><a href="mailto:hello@serene.example">hello@serene.example</a></p></div></div></section>
+  </main>
+
+  <footer class="footer"><a class="brand footer-brand" href="#top">SÉRÉNÉ<span>RESTAURANT · LONDON</span></a><p>Good food. Good company. Always.</p><span>© 2026 SÉRÉNÉ · CONCEPT WEBSITE</span></footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true"><button class="lightbox-close" aria-label="Close image">×</button><img src="" alt="Expanded gallery image"></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
